@@ -1,1 +1,1 @@
-Welcome to the CasaLista-Taller01 wiki!
+CasaLista-Taller01 wiki!
