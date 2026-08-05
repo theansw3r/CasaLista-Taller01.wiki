@@ -6,16 +6,16 @@
 
 La creación de una reserva reúne reglas que no deberían permanecer dentro de una vista:
 
-- validar que el bloque siga libre y pertenezca al profesional correcto (RN-01);
-- comprobar que todos los servicios pertenezcan al mismo profesional (RN-02);
-- verificar que el profesional esté verificado y cubra la zona del cliente (RN-07);
+- validar que el bloque siga libre y pertenezca al profesional correcto;
+- comprobar que todos los servicios pertenezcan al mismo profesional ;
+- verificar que el profesional esté verificado y cubra la zona del cliente ;
 - verificar que los servicios quepan en la duración del bloque;
 - congelar el precio y la duración de cada servicio en la línea de detalle;
 - calcular el total con la estrategia de tarifa vigente;
 - guardar la reserva, sus detalles y ocupar el bloque en una sola transacción;
 - notificar la creación.
 
-Una vista con todas estas decisiones tendría demasiados `if/else`, acceso directo a la base de datos y responsabilidades mezcladas.
+Una vista con todas estas decisiones tendraa demasiados `if/else`, acceso directo a la base de datos y responsabilidades mezcladas.
 
 ## Solución arquitectónica
 
