@@ -148,3 +148,4 @@ Entrar a `http://localhost:8080` con `laura@correo.com` / `casalista2026`, hacer
 curl http://localhost:8080/api/v1/salud/          # responde Django
 curl http://localhost:8080/api/v2/pagos/salud/    # responde Flask
 ```
+
